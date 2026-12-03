@@ -1,3 +1,6 @@
+> **Merged into saitamanistan/pc98-clean-bios (under `basic/`) on 2026-12-03; development continues there.**
+> This repository is kept read-only for history.
+
 # pc98-basic-rom
 
 A clean-room, minimal BASIC interpreter that runs from a ROM bank
